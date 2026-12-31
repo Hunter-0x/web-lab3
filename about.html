@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Про проєкт - Довідник вправ для тренувань</title>
+  <meta name="description" content="Інформація про довідник вправ, інструкція з користування, демонстраційне відео техніки та відповіді на часті запитання.">
+  <link rel="icon" href="favicon.ico">
+</head>
+<body>
+  <header>
+    <p><strong>Довідник вправ для тренувань</strong></p>
+    <nav aria-label="Основна навігація">
+      <ul>
+        <li><a href="index.html">Каталог</a></li>
+        <li><a href="about.html" aria-current="page">Про проєкт</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Про проєкт</h1>
+    <p>
+      «Довідник вправ для тренувань» - це простий навчальний каталог базових силових і функціональних вправ.
+      Його ідея - зібрати в одному місці зрозумілі картки з технікою виконання, потрібним інвентарем і планом навантаження без зайвого візуального шуму.
+    </p>
+
+    <section id="how-to-use" aria-labelledby="how-to-use-heading">
+      <h2 id="how-to-use-heading">Як користуватися каталогом</h2>
+      <ol>
+        <li>Відкрийте головну сторінку каталогу й перегляньте доступні вправи за групами м'язів.</li>
+        <li>Зверніть увагу на рівень складності та наявність потрібного інвентарю в картці.</li>
+        <li>Перейдіть на сторінку деталей вправи, щоб прочитати повну техніку й підібрати кількість підходів у таблиці.</li>
+        <li>Перед тренуванням виконайте коротку розминку, а вже потім переходьте до робочих підходів.</li>
+      </ol>
+    </section>
+
+    <section id="roadmap" aria-labelledby="roadmap-heading">
+      <h2 id="roadmap-heading">Що планується додати далі</h2>
+      <ul>
+        <li>Повноцінне оформлення сторінок стилями CSS та адаптивну сітку карток для телефонів і десктопів.</li>
+        <li>Живий пошук, фільтрацію за групою м'язів і сортування за кількістю повторень на JavaScript.</li>
+        <li>Можливість додавати власні вправи через форму та зберігати обрану програму тренувань у браузері.</li>
+        <li>Завантаження переліку вправ із сервера через REST API.</li>
+      </ul>
+    </section>
+
+    <section id="video-demo" aria-labelledby="video-demo-heading">
+      <h2 id="video-demo-heading">Демонстрація техніки присідань</h2>
+      <p>Короткий приклад ритму й глибини опускання під час виконання присідань із українськими субтитрами:</p>
+      <video controls width="640" height="360" preload="metadata" poster="media/preview.jpg">
+        <source src="media/squat-demo.webm" type="video/webm">
+        <source src="media/squat-demo.mp4" type="video/mp4">
+        <track kind="captions" src="media/squat-demo.uk.vtt" srclang="uk" label="Українська" default>
+        <p>Ваш браузер не підтримує відтворення вбудованого відео. <a href="media/squat-demo.mp4">Завантажте відеофайл у форматі MP4</a>.</p>
+      </video>
+    </section>
+
+    <section id="faq" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">Часті запитання</h2>
+
+      <details name="faq" open>
+        <summary>Чи підійдуть вправи з каталогу для занять удома?</summary>
+        <p>Так, частина вправ у каталозі (випади вперед, планка на ліктях) не потребує жодного інвентарю, а для підтягувань вистачить домашнього чи вуличного турніка.</p>
+      </details>
+
+      <details name="faq">
+        <summary>Як обрати кількість підходів і повторень для свого рівня?</summary>
+        <p>На сторінці деталей кожної вправи є таблиця з орієнтирами для початкового, середнього та просунутого рівнів. Починайте з меншої кількості підходів і додавайте вагу лише тоді, коли техніка стабільна.</p>
+      </details>
+
+      <details name="faq">
+        <summary>Чому на цьому етапі сайт відображається без оформлення?</summary>
+        <p>Зараз перевіряється чиста семантична структура HTML5, логіка заголовків, таблиць, медіа й доступність з клавіатури. Оформлення буде додано окремим кроком на наступному етапі розробки.</p>
+      </details>
+    </section>
+
+    <section id="author" aria-labelledby="author-heading">
+      <h2 id="author-heading">Контакти автора</h2>
+      <address>
+        Автор проєкту: Свистюр Дмитро Сергійович, група ІН-42/2.<br>
+        Навчальна пошта: <a href="mailto:d.svistiur@student.sumdu.edu.ua">d.svistiur@student.sumdu.edu.ua</a>
+      </address>
+    </section>
+  </main>
+
+  <footer>
+    <p>Контакт: <a href="mailto:d.svistiur@student.sumdu.edu.ua">d.svistiur@student.sumdu.edu.ua</a></p>
+    <p>&copy; 2026 Довідник вправ для тренувань</p>
+  </footer>
+</body>
+</html>
