@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Каталог вправ - Довідник вправ для тренувань</title>
+  <meta name="description" content="Каталог базових силових і функціональних вправ із поділом за групами м'язів, рівнем складності та переходами на сторінки деталей.">
+  <link rel="icon" href="favicon.ico">
+</head>
+<body>
+  <header>
+    <p><strong>Довідник вправ для тренувань</strong></p>
+    <nav aria-label="Основна навігація">
+      <ul>
+        <li><a href="index.html" aria-current="page">Каталог</a></li>
+        <li><a href="about.html">Про проєкт</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Каталог вправ для тренувань</h1>
+    <p>Базова добірка вправ для залу та домашніх занять із технікою виконання й орієнтирами навантаження.</p>
+
+    <section id="filters" aria-labelledby="filters-heading">
+      <h2 id="filters-heading">Пошук і фільтрація вправ</h2>
+      <form action="#catalog" method="get">
+        <p>
+          <label for="search-query">Назва вправи:</label>
+          <input id="search-query" name="q" type="search" placeholder="Наприклад, присідання або планка">
+        </p>
+        <p>
+          <label for="muscle-group">Група м'язів:</label>
+          <select id="muscle-group" name="muscle">
+            <option value="">Усі групи</option>
+            <option value="chest">Груди</option>
+            <option value="back">Спина</option>
+            <option value="legs">Ноги</option>
+            <option value="core">Кор</option>
+          </select>
+        </p>
+        <p>
+          <label for="difficulty-level">Рівень складності:</label>
+          <select id="difficulty-level" name="level">
+            <option value="">Будь-який</option>
+            <option value="beginner">Початковий</option>
+            <option value="intermediate">Середній</option>
+            <option value="advanced">Просунутий</option>
+          </select>
+        </p>
+        <p>
+          <button type="submit">Застосувати фільтр</button>
+          <button type="reset">Скинути</button>
+        </p>
+      </form>
+    </section>
+
+    <section id="catalog" aria-labelledby="catalog-heading">
+      <h2 id="catalog-heading">Перелік вправ</h2>
+      <ul>
+        <li>
+          <article id="exercise-squat">
+            <h3><a href="details.html">Присідання зі штангою на спині</a></h3>
+            <img
+              src="images/squat-800.jpg"
+              srcset="images/squat-400.jpg 400w, images/squat-800.jpg 800w"
+              sizes="(max-width: 600px) 100vw, 400px"
+              width="800"
+              height="533"
+              fetchpriority="high"
+              alt="Спортсмен виконує присідання зі штангою на плечах у тренажерному залі">
+            <p><strong>Група м'язів:</strong> Ноги</p>
+            <p><strong>Рекомендовані повторення:</strong> <data value="10">10 повторень</data></p>
+            <p><strong>Рівень складності:</strong> Середній</p>
+            <p><strong>Статус:</strong> Потрібна штанга</p>
+            <p><strong>Оновлено:</strong> <time datetime="2026-09-12">12 вересня 2026</time></p>
+            <p>Стопи на ширині плечей, носки трохи розведені назовні. Тримайте спину рівною, відводьте таз назад і опускайтеся до паралелі стегон із підлогою, після чого плавно піднімайтеся вгору.</p>
+          </article>
+        </li>
+
+        <li>
+          <article id="exercise-bench-press">
+            <h3><a href="details.html">Жим штанги лежачи</a></h3>
+            <img
+              src="images/bench-press-800.jpg"
+              srcset="images/bench-press-400.jpg 400w, images/bench-press-800.jpg 800w"
+              sizes="(max-width: 600px) 100vw, 400px"
+              width="800"
+              height="533"
+              loading="lazy"
+              alt="Виконання жиму штанги лежачи на горизонтальній лаві">
+            <p><strong>Група м'язів:</strong> Груди</p>
+            <p><strong>Рекомендовані повторення:</strong> <data value="8">8 повторень</data></p>
+            <p><strong>Рівень складності:</strong> Середній</p>
+            <p><strong>Статус:</strong> Потрібна штанга та лава</p>
+            <p><strong>Оновлено:</strong> <time datetime="2026-09-14">14 вересня 2026</time></p>
+            <p>Зведіть лопатки на лаві, щільно поставте стопи на підлогу. Опускайте гриф під контролем до середини грудей і без ривка витискайте штангу назад у вихідне положення.</p>
+          </article>
+        </li>
+
+        <li>
+          <article id="exercise-pull-ups">
+            <h3><a href="details.html">Підтягування на перекладині</a></h3>
+            <img
+              src="images/pull-ups-800.jpg"
+              srcset="images/pull-ups-400.jpg 400w, images/pull-ups-800.jpg 800w"
+              sizes="(max-width: 600px) 100vw, 400px"
+              width="800"
+              height="533"
+              loading="lazy"
+              alt="Атлет виконує підтягування прямим хватом на перекладині">
+            <p><strong>Група м'язів:</strong> Спина</p>
+            <p><strong>Рекомендовані повторення:</strong> <data value="12">12 повторень</data></p>
+            <p><strong>Рівень складності:</strong> Просунутий</p>
+            <p><strong>Статус:</strong> Потрібен турнік</p>
+            <p><strong>Оновлено:</strong> <time datetime="2026-09-15">15 вересня 2026</time></p>
+            <p>Візьміться за перекладину прямим хватом трохи ширше плечей. Тягніть груди до турніка за рахунок м'язів спини, не розгойдуючи корпус, і повільно опускайтеся до повного випрямлення рук.</p>
+          </article>
+        </li>
+
+        <li>
+          <article id="exercise-lunges">
+            <h3><a href="details.html">Випади вперед</a></h3>
+            <img
+              src="images/lunges-800.jpg"
+              srcset="images/lunges-400.jpg 400w, images/lunges-800.jpg 800w"
+              sizes="(max-width: 600px) 100vw, 400px"
+              width="800"
+              height="533"
+              loading="lazy"
+              alt="Виконання випаду вперед із рівним положенням корпусу">
+            <p><strong>Група м'язів:</strong> Ноги</p>
+            <p><strong>Рекомендовані повторення:</strong> <data value="16">16 повторень</data></p>
+            <p><strong>Рівень складності:</strong> Початковий</p>
+            <p><strong>Статус:</strong> Без інвентарю</p>
+            <p><strong>Оновлено:</strong> <time datetime="2026-09-16">16 вересня 2026</time></p>
+            <p>Зробіть широкий крок уперед і опускайте таз вертикально вниз, поки в обох колінах не утвориться кут близько 90 градусів. Відштовхніться п'ятою передньої ноги й поверніться у стійку.</p>
+          </article>
+        </li>
+
+        <li>
+          <article id="exercise-deadlift">
+            <h3><a href="details.html">Станова тяга</a></h3>
+            <img
+              src="images/deadlift-800.jpg"
+              srcset="images/deadlift-400.jpg 400w, images/deadlift-800.jpg 800w"
+              sizes="(max-width: 600px) 100vw, 400px"
+              width="800"
+              height="533"
+              loading="lazy"
+              alt="Стартове положення спортсмена перед виконанням станової тяги зі штангою">
+            <p><strong>Група м'язів:</strong> Спина</p>
+            <p><strong>Рекомендовані повторення:</strong> <data value="6">6 повторень</data></p>
+            <p><strong>Рівень складності:</strong> Просунутий</p>
+            <p><strong>Статус:</strong> Потрібна штанга</p>
+            <p><strong>Оновлено:</strong> <time datetime="2026-09-18">18 вересня 2026</time></p>
+            <p>Підійдіть близько до грифа, тримайте поперек у нейтральному положенні та напружте корпус. Піднімайте штангу вздовж гомілок за рахунок ніг і сідниць, уникаючи округлення спини.</p>
+          </article>
+        </li>
+
+        <li>
+          <article id="exercise-plank">
+            <h3><a href="details.html">Планка на ліктях</a></h3>
+            <img
+              src="images/plank-800.jpg"
+              srcset="images/plank-400.jpg 400w, images/plank-800.jpg 800w"
+              sizes="(max-width: 600px) 100vw, 400px"
+              width="800"
+              height="533"
+              loading="lazy"
+              alt="Утримання статичної планки на передпліччях на килимку">
+            <p><strong>Група м'язів:</strong> Кор</p>
+            <p><strong>Рекомендована тривалість:</strong> <data value="60">60 секунд</data></p>
+            <p><strong>Рівень складності:</strong> Початковий</p>
+            <p><strong>Статус:</strong> Без інвентарю</p>
+            <p><strong>Оновлено:</strong> <time datetime="2026-09-20">20 вересня 2026</time></p>
+            <p>Поставте лікті точно під плечима, витягніть тіло в одну пряму лінію від голови до п'ят і тримайте прес у напрузі. Слідкуйте, щоб поперек не прогинався вниз, і дихайте рівномірно.</p>
+          </article>
+        </li>
+      </ul>
+    </section>
+
+    <aside id="warmup" aria-labelledby="warmup-heading">
+      <h2 id="warmup-heading">Коротка пам'ятка перед тренуванням</h2>
+      <p>Перед основними підходами приділіть 7-10 хвилин суглобовій розминці та зробіть один легкий підхід без додаткової ваги, щоб підготувати м'язи й зв'язки.</p>
+    </aside>
+  </main>
+
+  <footer>
+    <p>Контакт: <a href="mailto:d.svistiur@student.sumdu.edu.ua">d.svistiur@student.sumdu.edu.ua</a></p>
+    <p>&copy; 2026 Довідник вправ для тренувань</p>
+  </footer>
+</body>
+</html>
